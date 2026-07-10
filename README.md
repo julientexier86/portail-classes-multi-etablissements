@@ -1,5 +1,7 @@
 # Portail Classes Multi Etablissements
 
+![Node.js](https://img.shields.io/badge/Node.js-serveur-339933?logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-backend-000000?logo=express&logoColor=white) ![Type](https://img.shields.io/badge/Type-portail%20collaboratif-7c3aed) ![Multi-établissements](https://img.shields.io/badge/Mode-multi--établissements-2563eb)
+
 Application web collaborative pour confectionner les classes d'un ou plusieurs etablissements scolaires.
 
 Le portail permet a un Guru de superviser la repartition pendant que plusieurs enseignants travaillent en meme temps, chacun sur son niveau. La synchronisation utilise une API HTTP classique, sans WebSocket, afin de rester compatible avec un hebergement mutualise de type o2switch/cPanel.
