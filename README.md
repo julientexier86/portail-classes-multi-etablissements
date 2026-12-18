@@ -1,4 +1,16 @@
-# Portail Classes Multi Etablissements
+# Portail Classes Multi Etablissements — dépôt archivé
+
+> **Ce dépôt n'est plus maintenu.** Le mode multi-établissements fait désormais partie de [confection-des-classes-gencay](https://github.com/julientexier86/confection-des-classes-gencay) : définir `MULTI_ETABLISSEMENTS=1` sur le serveur.
+>
+> Ce dépôt garde des défauts de sécurité corrigés seulement dans l'outil fusionné :
+> - codes d'accès par défaut, et création de session à la connexion ;
+> - code du serveur publié en ligne ;
+> - bouton « Tout effacer » en panne.
+>
+> Ne déployez plus cette version. Une installation existante doit être remplacée par l'outil fusionné. Les fichiers de `sessions/` restent lisibles, avec la même `SESSION_ENCRYPTION_KEY`.
+
+---
+
 
 ![Node.js](https://img.shields.io/badge/Node.js-serveur-339933?logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-backend-000000?logo=express&logoColor=white) ![Type](https://img.shields.io/badge/Type-portail%20collaboratif-7c3aed) ![Multi-établissements](https://img.shields.io/badge/Mode-multi--établissements-2563eb)
 
